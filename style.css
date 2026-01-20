@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+.bank-container {
+  background: white;
+  padding: 25px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+/* Balance display */
+.balance-box {
+  background: #e0e7ff;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* Input + buttons */
+.transaction-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* Buttons using Flexbox */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  border-radius: 5px;
+}
+
+#deposit {
+  background-color: #22c55e;
+}
+
+#withdraw {
+  background-color: #ef4444;
+}
+
+#message {
+  font-size: 14px;
+}
+@media (max-width: 480px) {
+  .bank-container {
+    width: 90%;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+}
